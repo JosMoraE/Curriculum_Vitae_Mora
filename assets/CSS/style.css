@@ -1,0 +1,199 @@
+/* Quita el espacio en blanco entre elementos */
+body, html {
+    margin: 0;
+    padding: 0;
+}
+
+/* Controla el padding del contenedor de la portada */
+.Portada {
+    padding-top: 40px; /* puedes ajustar a tu gusto */
+}
+
+/* Si quieres que el Headbar quede más pegado sin saltos */
+.Headbar {
+    margin: 0;
+    padding: 15px 0;
+    
+}
+.Headbar{
+    text-align: right;
+    background-color: #15184A;
+}
+.Headbar a {
+    display: inline-block;
+    background-color: #1e1e1e;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #00ffff;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+    font-family: 'Orbitron', sans-serif;
+    margin: 10px;
+    text-decoration: none; /* quita el subrayado */
+}
+.Headbar a:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #00ffff;
+}
+
+.Portada button{
+    background-color: #1e1e1e;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #00ffff;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+    font-family: 'Orbitro', sans-serif;
+    margin: 10px;
+}
+.Portada button:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #00ffff;
+}
+
+.Portada{
+    font-family: 'Orbitro', sans-serif;
+    font-size: x-large;
+    color: #FFF1A8;
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    background-color: #15184A;
+
+}
+.mostrarSobreMi{
+    background-color: #0F1138;
+    font-family: 'Orbitro', sans-serif;
+    text-align: left;
+    padding-left: 18%;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    color: white;
+
+}
+.mostrarSobreMi h3{
+    color: #FFF1A8;
+}
+.lenguages{
+    display: flex;
+    justify-content: center;
+    padding-right: 20%;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.icono{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    color: white;
+    font-family: 'Orbitron', sans-serif;
+}
+.frameworks{
+    display: flex;
+    justify-content: center;
+    padding-right: 20%;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.frames{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    color: white;
+    font-family: 'Orbitron', sans-serif;
+}
+.proyectos{
+    background-color: #0F1138;
+    font-family: 'Orbitro', sans-serif;
+    text-align: left;
+    padding-left: 18%;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    color: white;
+}
+
+.mostrarProyectos{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #080821;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    gap: 40px;
+    color: white;
+    font-family: 'Orbitron', sans-serif;
+    text-align: left;
+    padding-left: 18%;
+    color: #FFF1A8;
+}
+.texto_slider{
+    flex: 1;
+    text-align: center;
+}
+
+.imagen_slider {
+    width: 400px; /* o el tamaño que quieras */
+    height: 350px;
+    border-radius: 20px;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 0 15px #00ffff;
+    transition: background-image 1s ease-in-out;
+}
+
+
+.mostrarContactoRapido{
+    background-color: #040412;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    color: white;
+    font-family: 'Orbitron', sans-serif;
+    text-align: left;
+    padding-left: 18%;
+    color: #FFF1A8;
+}
+
+.formularioContacto {
+    background-color: #0F1138;
+    padding: 30px 18%;
+    color: white;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.formularioContacto h3 {
+    color: #FFF1A8;
+}
+
+.formularioContacto input,
+.formularioContacto textarea {
+    width: 80%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    margin-top: 5px;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.formularioContacto button {
+    background-color: #1e1e1e;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #00ffff;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.formularioContacto button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #00ffff;
+}
